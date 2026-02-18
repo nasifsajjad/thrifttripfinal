@@ -1,0 +1,6 @@
+
+{
+  "name": "Thrift Trip",
+  "description": "An intelligent budget travel search engine that pairs the cheapest flights with the best value hotels for your specific dates, offering a complete transparent travel plan.",
+  "requestFramePermissions": []
+}
